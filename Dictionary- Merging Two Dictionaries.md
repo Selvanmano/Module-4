@@ -30,4 +30,3 @@ Merged Dictionary: {'a': 1, 'b': 3, 'c': 4}
 ## Result
 Here are the **Program**, **Output**, and **Result** sections for merging two dictionaries, ready to paste into your Markdown file:
 
-]
